@@ -7,7 +7,7 @@ Welcome to the Fitana wiki!
 ### The Values
 
 ## Who is behind it?
-Rodrigo Diez Villamuera (me! 🤚). A software developer and frustrated endurance sports enthusiast, aiming to join two of his passions in life: building software and exercising.
+[Rodrigo Diez Villamuera](github.com/rodrigodiez) (me! 🤚). A software developer and frustrated endurance sports enthusiast, aiming to join two of his passions in life: building software and exercising.
 
 ## Our Roadmap
 
