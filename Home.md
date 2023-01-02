@@ -2,14 +2,14 @@ Welcome to the Fitana wiki!
 
 ## What is Fitana?
 
-### The Mission
+### Mission
 
-### The Values
+### Values
 
 ## Who is behind it?
 [Rodrigo Diez Villamuera](github.com/rodrigodiez) (me! 🤚). A software developer and frustrated endurance sports enthusiast, aiming to join two of his passions in life: building software and exercising.
 
-## Our Roadmap
+## Roadmap
 
 ### MVP
 > Target: 1st Quarter 2023
